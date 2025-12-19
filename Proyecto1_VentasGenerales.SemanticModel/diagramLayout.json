@@ -1,0 +1,214 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 784.28571428571433,
+        "y": 161.42857142857144
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1011.4285714285714,
+            "y": 450
+          },
+          "nodeIndex": "Analisis_Ventas",
+          "nodeLineageTag": "a4408e52-f8a1-448b-ae32-41f8db569017",
+          "size": {
+            "height": 443,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 1905.7142857142858,
+            "y": 0
+          },
+          "nodeIndex": "Medidas",
+          "nodeLineageTag": "d4267abc-149c-4d99-87b0-508224afa77a",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 1177.8571428571427,
+            "y": 2.5714285714285552
+          },
+          "nodeIndex": "Medidas_Inteligencia_Tiempo",
+          "nodeLineageTag": "8ab37ad2-5de5-4a7e-a26d-a86bb0a5191c",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 165.85714285714283,
+            "y": 562.85714285714289
+          },
+          "nodeIndex": "Dim_Calendario",
+          "nodeLineageTag": "d8fe7725-b0f7-4799-ac78-400f7fc8acd1",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 895,
+            "y": 0
+          },
+          "nodeIndex": "Medidas_Participacion_Ranking",
+          "nodeLineageTag": "d9c0ee21-b850-4f8f-9694-9b41a1c31cf3",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1003.9999999999999,
+            "y": 924.57142857142867
+          },
+          "nodeIndex": "Dim_Categoria",
+          "nodeLineageTag": "7e656274-b5e7-4087-8f72-52eba8d72eda",
+          "size": {
+            "height": 223.71428571428578,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 708.57142857142856,
+            "y": 926.28571428571433
+          },
+          "nodeIndex": "Dim_Clientes",
+          "nodeLineageTag": "83a4f084-51f1-4dbc-8c08-64edfb276ff0",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 1696.2857142857142,
+            "y": 310
+          },
+          "nodeIndex": "Dim_Marca",
+          "nodeLineageTag": "38033a92-674d-4b5a-8871-0396c5b8c3fc",
+          "size": {
+            "height": 145,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 677.42857142857167,
+            "y": 310.28571428571439
+          },
+          "nodeIndex": "Dim_Vendedor",
+          "nodeLineageTag": "8f0273c1-a6d7-4743-b9ce-797181fc28d1",
+          "size": {
+            "height": 203.71428571428578,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 1445.4285714285716,
+            "y": 900.71428571428578
+          },
+          "nodeIndex": "Dim_Agencias",
+          "nodeLineageTag": "13f206d3-031c-46db-9232-81bfe3fd58d5",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1428.2857142857142,
+            "y": 9.8571428571428328
+          },
+          "nodeIndex": "Churn_Umbral",
+          "nodeLineageTag": "ee680b1b-9c4f-4a1f-991d-2c8d2b139650",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1663.7142857142858,
+            "y": 3.2857142857142208
+          },
+          "nodeIndex": "Medidas_Churn",
+          "nodeLineageTag": "62567dd2-7702-4ac6-8266-ae16e7d2cefb",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2023.8571428571429,
+            "y": 474.14285714285722
+          },
+          "nodeIndex": "Medidas_Rate",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2142.0000000000005,
+            "y": 474.14285714285722
+          },
+          "nodeIndex": "Medidas_Clientes_Activos",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2260.1428571428578,
+            "y": 474.14285714285722
+          },
+          "nodeIndex": "Medidas_Serie",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 70,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}
